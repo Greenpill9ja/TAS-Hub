@@ -4,6 +4,7 @@ import { Twitter, Linkedin, Youtube } from "lucide-react";
 import { useActionState } from "react";
 import { submitContactForm } from "@/app/actions/contact";
 import Image from "next/image";
+import Link from "next/link";
 import { buttonStyles } from "@/components/ui/button-styles";
 
 type TeamMember = {
@@ -260,7 +261,8 @@ export default function Footer({ showMemorial = true, showTeam = true }: { showM
     
 </div>
                     </div>
-                    <div className="flex items-center gap-4">
+                    <div className="flex flex-wrap items-center justify-center gap-4">
+                        <Link href="/brand" className="inline-flex min-h-11 items-center rounded-sm font-body text-sm font-bold text-primary underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">Brand kit</Link>
                         <a href="https://x.com/techandsunhubs" target="_blank" rel="noopener noreferrer" className="text-dark/40 transition-colors hover:text-primary" aria-label="Twitter">
                             <Twitter className="h-7 w-7" />
                         </a>
